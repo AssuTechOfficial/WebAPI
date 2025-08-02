@@ -17,6 +17,7 @@ namespace WepAPI.API
 {
     public partial class WebAPI : System.Web.UI.Page
     { 
+        SqlConnection con = new SqlConnection("Data Source=Your-Server IP;Initial Catalog=DB-Name;User ID=Id;Password=pass");
         protected void Page_Load(object sender, EventArgs e)
         {
             if (Request.RequestType.ToUpper() == "POST")
